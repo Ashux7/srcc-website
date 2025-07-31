@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shri Ram College of Commerce - Excellence in Education Since 1926</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor Trail -->
+    <canvas id="cursor-trail"></canvas>
+    
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-animation">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+            </div>
+            <div class="loading-text">SHRI RAM COLLEGE OF COMMERCE</div>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="SRCC Logo" class="srcc-logo" />
+                <span class="logo-text">SHREE RAM COLLEGE</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-page="home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#about" class="nav-link" data-page="about">
+                    <i class="fas fa-info-circle"></i>
+                    <span>About Us</span>
+                </a>
+                <a href="#faculty" class="nav-link" data-page="faculty">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <span>Faculty</span>
+                </a>
+                <a href="#alumni" class="nav-link" data-page="alumni">
+                    <i class="fas fa-users"></i>
+                    <span>Alumni</span>
+                </a>
+                <a href="#courses" class="nav-link" data-page="courses">
+                    <i class="fas fa-book-open"></i>
+                    <span>Courses</span>
+                </a>
+                <a href="#student-life" class="nav-link" data-page="student-life">
+                    <i class="fas fa-university"></i>
+                    <span>Student Life</span>
+                </a>
+                <a href="#contact" class="nav-link" data-page="contact">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- HOME PAGE -->
+        <section id="home" class="page active">
+            <div class="hero-section">
+                <div class="hero-background"></div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="typing-text"></span>
+                            <span class="cursor-blink">|</span>
+                        </h1>
+                        <p class="hero-subtitle fade-in-up" data-delay="1000">Excellence in Commerce Education Since 1926</p>
+                        <div class="hero-stats fade-in-up" data-delay="1500">
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="90">0</span>
+                                <span class="stat-label">% Placement Rate</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="35">0</span>
+                                <span class="stat-label">LPA Highest Package</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="11">0</span>
+                                <span class="stat-label">NIRF Ranking</span>
+                            </div>
+                        </div>
+                        <div class="hero-buttons fade-in-up" data-delay="2000">
+                            <button class="btn btn-primary explore-btn">
+                                <span>Explore SRCC</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                            <button class="btn btn-outline admission-btn">
+                                <span>Admissions</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-elements">
+                    <div class="floating-icon" data-icon="fas fa-graduation-cap"></div>
+                    <div class="floating-icon" data-icon="fas fa-book"></div>
+                    <div class="floating-icon" data-icon="fas fa-trophy"></div>
+                    <div class="floating-icon" data-icon="fas fa-star"></div>
+                </div>
+            </div>
+
+            <!-- News Section -->
+            <div class="news-section">
+                <div class="container">
+                    <h2 class="section-title">Latest News & Updates</h2>
+                    <div class="news-grid">
+                        <div class="news-card hover-lift">
+                            <div class="news-date">December 2024</div>
+                            <h3>SRCC Placements 2024: Record 500+ Offers</h3>
+                            <p>College achieves 90% placement rate with highest package of ₹35 LPA</p>
+                            <button class="read-more-btn">Read More</button>
+                        </div>
+                        <div class="news-card hover-lift">
+                            <div class="news-date">March 2023</div>
+                            <h3>NAAC A++ Accreditation Renewed</h3>
+                            <p>SRCC receives A++ grading with CGPA of 3.75 in second cycle</p>
+                            <button class="read-more-btn">Read More</button>
+                        </div>
+                        <div class="news-card hover-lift">
+                            <div class="news-date">June 2023</div>
+                            <h3>India Today Ranking: #1 in Commerce</h3>
+                            <p>SRCC maintains top position in commerce education for fifth consecutive year</p>
+                            <button class="read-more-btn">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT US PAGE -->
+        <section id="about" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1 class="page-title">About SRCC</h1>
+                    <p class="page-subtitle">90 Years of Excellence in Commerce Education</p>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="container">
+                    <div class="about-grid">
+                        <div class="about-history card hover-lift">
+                            <div class="card-icon">
+                                <i class="fas fa-history"></i>
+                            </div>
+                            <h3 style="color: blue;">Our History</h3>
+                            <p>Founded in 1926 by the visionary Sir Shri Ram, SRCC has been a pioneer in commerce education in India. Our legacy spans over nine decades of academic excellence, producing leaders who have shaped the business landscape of the nation.</p>
+                        </div>
+                        
+                        <div class="about-mission card hover-lift">
+                            <div class="card-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h3 style="color: blue;">Our Mission</h3>
+                            <p>To provide world-class education in commerce and economics, fostering critical thinking, ethical values, and entrepreneurial spirit among students to create future business leaders and responsible citizens.</p>
+                        </div>
+                        
+                        <div class="about-vision card hover-lift">
+                            <div class="card-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3 style="color: blue;">Our Vision</h3>
+                            <p>To be a globally recognized institution of excellence in commerce education, contributing to society through innovative teaching, research, and community engagement while maintaining our commitment to holistic development.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="achievements-section">
+                        <h2 class="section-title">Our Achievements</h2>
+                        <div class="achievements-grid">
+                            <div class="achievement-item slide-in-left">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <div class="achievement-content">
+                                    <h4>NAAC A++ Accreditation</h4>
+                                    <p>Achieved with CGPA of 3.75, reflecting our commitment to quality education</p>
+                                </div>
+                            </div>
+                            
+                            <div class="achievement-item slide-in-right">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-medal"></i>
+                                </div>
+                                <div class="achievement-content">
+                                    <h4>NIRF Ranking #11</h4>
+                                    <p>Consistently ranked among top colleges in India for academic excellence</p>
+                                </div>
+                            </div>
+                            
+                            <div class="achievement-item slide-in-left">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="achievement-content">
+                                    <h4>India Today #1 Commerce</h4>
+                                    <p>Ranked #1 in Commerce for 5 consecutive years by India Today</p>
+                                </div>
+                            </div>
+                            
+                            <div class="achievement-item slide-in-right">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-landmark"></i>
+                                </div>
+                                <div class="achievement-content">
+                                    <h4>Heritage Building Status</h4>
+                                    <p>Recognized as heritage building by Delhi Government for architectural significance</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FACULTY PAGE -->
+        <section id="faculty" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1 class="page-title">Our Faculty</h1>
+                    <p class="page-subtitle">Distinguished Educators Shaping Future Leaders</p>
+                </div>
+            </div>
+            
+            <div class="faculty-content">
+                <div class="container">
+                    <!-- Principal -->
+                    <div class="principal-section">
+                        <div class="principal-card hover-lift">
+                            <div class="faculty-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="faculty-info">
+                                <h3>Prof. Simrit Kaur</h3>
+                                <div class="faculty-position">Principal</div>
+                                <div class="faculty-qualification">Ph.D.(FMS,DU), M.Phil (DU), M.A. Economics (DSE,DU)</div>
+                                <p>Leading SRCC with vision and dedication towards academic excellence and holistic student development.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Commerce Department -->
+                    <div class="department-section">
+                        <h2 class="department-title">Commerce Department</h2>
+                        <div class="faculty-grid">
+                            <div class="faculty-card hover-lift">
+                                <div class="faculty-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="faculty-info">
+                                    <h4>Prof. Deepashree</h4>
+                                    <div class="faculty-position">Professor</div>
+                                    <div class="faculty-qualification">M.B.E., M.Phil., Ph.D.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="faculty-card hover-lift">
+                                <div class="faculty-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="faculty-info">
+                                    <h4>Prof. Suman Bhakri</h4>
+                                    <div class="faculty-position">Professor</div>
+                                    <div class="faculty-qualification">M.B.E., M.Phil., Ph.D.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="faculty-card hover-lift">
+                                <div class="faculty-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="faculty-info">
+                                    <h4>Prof. Rachna Jawa</h4>
+                                    <div class="faculty-position">Professor</div>
+                                    <div class="faculty-qualification">M.Com., M.Phil., Ph.D.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="faculty-card hover-lift">
+                                <div class="faculty-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="faculty-info">
+                                    <h4>Dr. Amit Sachdeva</h4>
+                                    <div class="faculty-position">Associate Professor</div>
+                                    <div class="faculty-qualification">M.Com., M.Phil., M.B.A., Ph.D.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Economics Department -->
+                    <div class="department-section">
+                        <h2 class="department-title">Economics Department</h2>
+                        <div class="faculty-grid">
+                            <div class="faculty-card hover-lift">
+                                <div class="faculty-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="faculty-info">
+                                    <h4>Prof. Ritu Ranjan</h4>
+                                    <div class="faculty-position">Professor</div>
+                                    <div class="faculty-qualification">M.A., M.Phil., Ph.D.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="faculty-card hover-lift">
+                                <div class="faculty-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="faculty-info">
+                                    <h4>Dr. Rajiv Jha</h4>
+                                    <div class="faculty-position">Associate Professor</div>
+                                    <div class="faculty-qualification">M.A., M.Phil., Ph.D.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ALUMNI PAGE -->
+        <section id="alumni" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1 class="page-title">Notable Alumni</h1>
+                    <p class="page-subtitle">SRCC Graduates Making a Difference</p>
+                </div>
+            </div>
+            
+            <div class="alumni-content">
+                <div class="container">
+                    <div class="alumni-grid">
+                        <div class="alumni-card hover-lift">
+                            <div class="alumni-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="alumni-info">
+                                <h3>Arun Jaitley</h3>
+                                <div class="alumni-achievement">Former Finance Minister of India</div>
+                                <div class="alumni-batch">Batch of 1973</div>
+                                <p>Distinguished politician and lawyer who served as Finance Minister and played a crucial role in India's economic reforms.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="alumni-card hover-lift">
+                            <div class="alumni-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="alumni-info">
+                                <h3>Anshu Jain</h3>
+                                <div class="alumni-achievement">Former Co-CEO, Deutsche Bank</div>
+                                <div class="alumni-batch">Batch of 1980s</div>
+                                <p>Global banking leader who led Deutsche Bank and made significant contributions to international finance.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="alumni-card hover-lift">
+                            <div class="alumni-avatar">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="alumni-info">
+                                <h3>Nimrat Kaur</h3>
+                                <div class="alumni-achievement">Bollywood Actress</div>
+                                <div class="alumni-batch">Batch of 2003</div>
+                                <p>Acclaimed actress known for films like 'The Lunchbox' and 'Airlift', bringing Indian cinema to global recognition.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="alumni-card hover-lift">
+                            <div class="alumni-avatar">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="alumni-info">
+                                <h3>Gulshan Grover</h3>
+                                <div class="alumni-achievement">Bollywood Actor</div>
+                                <div class="alumni-batch">Batch of 1970s</div>
+                                <p>Veteran actor with over 400 films in multiple languages, known internationally as the 'Bad Man' of Bollywood.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="alumni-card hover-lift">
+                            <div class="alumni-avatar">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <div class="alumni-info">
+                                <h3>Rakeysh Omprakash Mehra</h3>
+                                <div class="alumni-achievement">Film Director</div>
+                                <div class="alumni-batch">Batch of 1980s</div>
+                                <p>Award-winning director of critically acclaimed films like 'Rang De Basanti' and 'Bhaag Milkha Bhaag'.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="alumni-card hover-lift">
+                            <div class="alumni-avatar">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="alumni-info">
+                                <h3>Manoj Kohli</h3>
+                                <div class="alumni-achievement">Former CEO, Bharti Airtel</div>
+                                <div class="alumni-batch">Batch of 1980s</div>
+                                <p>Telecommunications industry leader who played a key role in India's mobile revolution as CEO of Bharti Airtel.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSES PAGE -->
+        <section id="courses" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1 class="page-title">Our Courses</h1>
+                    <p class="page-subtitle">Comprehensive Programs for Future Leaders</p>
+                </div>
+            </div>
+            
+            <div class="courses-content">
+                <div class="container">
+                    <!-- Undergraduate Courses -->
+                    <div class="courses-section">
+                        <h2 class="section-title">Undergraduate Programs</h2>
+                        <div class="courses-grid">
+                            <div class="course-card hover-lift">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <h3>B.Com (Honours)</h3>
+                                </div>
+                                <div class="course-details">
+                                    <div class="course-info">
+                                        <span class="info-label">Duration:</span>
+                                        <span class="info-value">3 years</span>
+                                    </div>
+                                    <div class="course-info">
+                                        <span class="info-label">Fees:</span>
+                                        <span class="info-value">₹87,700</span>
+                                    </div>
+                                    <div class="course-info">
+                                        <span class="info-label">Eligibility:</span>
+                                        <span class="info-value">10+2 with Commerce/Math</span>
+                                    </div>
+                                </div>
+                                <div class="course-description">
+                                    <p>Comprehensive program covering accounting, finance, business law, and economics with focus on practical applications.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="course-card hover-lift">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-chart-pie"></i>
+                                    </div>
+                                    <h3>B.A. (Honours) Economics</h3>
+                                </div>
+                                <div class="course-details">
+                                    <div class="course-info">
+                                        <span class="info-label">Duration:</span>
+                                        <span class="info-value">3 years</span>
+                                    </div>
+                                    <div class="course-info">
+                                        <span class="info-label">Fees:</span>
+                                        <span class="info-value">₹87,700</span>
+                                    </div>
+                                    <div class="course-info">
+                                        <span class="info-label">Eligibility:</span>
+                                        <span class="info-value">10+2 with Economics/Math</span>
+                                    </div>
+                                </div>
+                                <div class="course-description">
+                                    <p>In-depth study of economic theories, policies, and their applications in real-world scenarios with analytical focus.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Postgraduate Courses -->
+                    <div class="courses-section">
+                        <h2 class="section-title">Postgraduate Programs</h2>
+                        <div class="courses-grid">
+                            <div class="course-card hover-lift">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <h3>M.Com</h3>
+                                </div>
+                                <div class="course-details">
+                                    <div class="course-info">
+                                        <span class="info-label">Duration:</span>
+                                        <span class="info-value">2 years</span>
+                                    </div>
+                                    <div class="course-info">
+                                        <span class="info-label">Eligibility:</span>
+                                        <span class="info-value">Bachelor's in Commerce</span>
+                                    </div>
+                                </div>
+                                <div class="course-description">
+                                    <p>Advanced study in commerce with specialization options and research components for academic excellence.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="course-card hover-lift">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-calculator"></i>
+                                    </div>
+                                    <h3>M.A. Economics</h3>
+                                </div>
+                                <div class="course-details">
+                                    <div class="course-info">
+                                        <span class="info-label">Duration:</span>
+                                        <span class="info-value">2 years</span>
+                                    </div>
+                                    <div class="course-info">
+                                        <span class="info-label">Eligibility:</span>
+                                        <span class="info-value">Bachelor's in Economics</span>
+                                    </div>
+                                </div>
+                                <div class="course-description">
+                                    <p>Advanced economic analysis and research methodology for careers in policy, research, and academia.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="course-card hover-lift">
+                                <div class="course-header">
+                                    <div class="course-icon">
+                                        <i class="fas fa-globe"></i>
+                                    </div>
+                                    <h3>PG Diploma in GBO</h3>
+                                </div>
+                                <div class="course-details">
+                                    <div class="course-info">
+                                        <span class="info-label">Duration:</span>
+                                        <span class="info-value">2 years</span>
+                                    </div>
+                                    <div class="course-info">
+                                        <span class="info-label">Fees:</span>
+                                        <span class="info-value">₹3.2 Lakh</span>
+                                    </div>
+                                    <div class="course-info">
+                                        <span class="info-label">Eligibility:</span>
+                                        <span class="info-value">Graduation with 50%</span>
+                                    </div>
+                                </div>
+                                <div class="course-description">
+                                    <p>Global Business Operations program focusing on international trade, finance, and business management.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Placement Statistics -->
+                    <div class="placement-section">
+                        <h2 class="section-title">Placement Statistics</h2>
+                        <div class="placement-stats">
+                            <div class="stat-card hover-lift">
+                                <div class="stat-icon">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <div class="stat-number" data-target="90">0</div>
+                                <div class="stat-label">% Placement Rate</div>
+                            </div>
+                            
+                            <div class="stat-card hover-lift">
+                                <div class="stat-icon">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                </div>
+                                <div class="stat-number" data-target="35">0</div>
+                                <div class="stat-label">LPA Highest Package</div>
+                            </div>
+                            
+                            <div class="stat-card hover-lift">
+                                <div class="stat-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                                <div class="stat-number" data-target="8.63">0</div>
+                                <div class="stat-label">LPA Average Package</div>
+                            </div>
+                            
+                            <div class="stat-card hover-lift">
+                                <div class="stat-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <div class="stat-number" data-target="500">0</div>
+                                <div class="stat-label">+ Job Offers</div>
+                            </div>
+                        </div>
+                        
+                        <div class="top-recruiters">
+                            <h3>Top Recruiters</h3>
+                            <div class="recruiters-list">
+                                <span class="recruiter-tag">McKinsey & Company</span>
+                                <span class="recruiter-tag">Boston Consulting Group</span>
+                                <span class="recruiter-tag">Bain & Company</span>
+                                <span class="recruiter-tag">Deloitte</span>
+                                <span class="recruiter-tag">EY</span>
+                                <span class="recruiter-tag">KPMG</span>
+                                <span class="recruiter-tag">Goldman Sachs</span>
+                                <span class="recruiter-tag">JP Morgan</span>
+                                <span class="recruiter-tag">Google</span>
+                                <span class="recruiter-tag">Microsoft</span>
+                                <span class="recruiter-tag">Accenture</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STUDENT LIFE PAGE -->
+        <section id="student-life" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1 class="page-title">Student Life at SRCC</h1>
+                    <p class="page-subtitle">Beyond Academics - A Holistic Experience</p>
+                </div>
+            </div>
+            
+            <div class="student-life-content">
+                <div class="container">
+                    <!-- Societies Section -->
+                    <div class="societies-section">
+                        <h2 class="section-title">Student Societies & Clubs</h2>
+                        <div class="societies-grid">
+                            <div class="society-card hover-lift">
+                                <div class="society-icon">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <h3 style="color: burlywood;">Enactus SRCC</h3>
+                                <div class="society-category">Social Entrepreneurship</div>
+                                <p>Community development projects and social impact initiatives</p>
+                            </div>
+                            
+                            <div class="society-card hover-lift">
+                                <div class="society-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h3 style="color: burlywood;">Economics Society</h3>
+                                <div class="society-category">Academic</div>
+                                <p>Economic debates, seminars, and guest lectures by renowned economists</p>
+                            </div>
+                            
+                            <div class="society-card hover-lift">
+                                <div class="society-icon">
+                                    <i class="fas fa-coins"></i>
+                                </div>
+                                <h3 style="color: burlywood;">Finance & Investment Cell</h3>
+                                <div class="society-category">Professional</div>
+                                <p>Financial education, investment strategies, and market analysis</p>
+                            </div>
+                            
+                            <div class="society-card hover-lift">
+                                <div class="society-icon">
+                                    <i class="fas fa-theater-masks"></i>
+                                </div>
+                                <h3 style="color: burlywood;">Dramatics Society</h3>
+                                <div class="society-category">Cultural</div>
+                                <p>Theatre performances, plays, and dramatic arts</p>
+                            </div>
+                            
+                            <div class="society-card hover-lift">
+                                <div class="society-icon">
+                                    <i class="fas fa-microphone"></i>
+                                </div>
+                                <h3 style="color: burlywood;">Debating Society</h3>
+                                <div class="society-category">Literary</div>
+                                <p>Parliamentary debates, public speaking, and oratory skills</p>
+                            </div>
+                            
+                            <div class="society-card hover-lift">
+                                <div class="society-icon">
+                                    <i class="fas fa-hands-helping"></i>
+                                </div>
+                                <h3 style="color: burlywood;">NSS SRCC</h3>
+                                <div class="society-category">Service</div>
+                                <p>Community service and nation-building activities</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Infrastructure Section -->
+                    <div class="infrastructure-section">
+                        <h2 class="section-title">Campus Infrastructure</h2>
+                        <div class="infrastructure-grid">
+                            <div class="facility-card hover-lift">
+                                <div class="facility-icon">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <h3 style="color: gold;">Digital Library</h3>
+                                <p>74,000+ books and 80+ journals with digital access</p>
+                            </div>
+                            
+                            <div class="facility-card hover-lift">
+                                <div class="facility-icon">
+                                    <i class="fas fa-swimming-pool"></i>
+                                </div>
+                                <h3 style="color: gold;">Swimming Pool</h3>
+                                <p>Olympic-size swimming pool for fitness and competitions</p>
+                            </div>
+                            
+                            <div class="facility-card hover-lift">
+                                <div class="facility-icon">
+                                    <i class="fas fa-dumbbell"></i>
+                                </div>
+                                <h3 style="color: gold;">Gymnasium</h3>
+                                <p>Fully equipped fitness center with modern equipment</p>
+                            </div>
+                            
+                            <div class="facility-card hover-lift">
+                                <div class="facility-icon">
+                                    <i class="fas fa-futbol"></i>
+                                </div>
+                                <h3 style="color: gold;">Sports Complex</h3>
+                                <p>Multi-sport stadium with 1200 seating capacity</p>
+                            </div>
+                            
+                            <div class="facility-card hover-lift">
+                                <div class="facility-icon">
+                                    <i class="fas fa-bed"></i>
+                                </div>
+                                <h3 style="color: gold;">Hostels</h3>
+                                <p>Separate hostels for boys (150) and girls (53) with modern amenities</p>
+                            </div>
+                            
+                            <div class="facility-card hover-lift">
+                                <div class="facility-icon">
+                                    <i class="fas fa-wifi"></i>
+                                </div>
+                                <h3 style="color: gold;">Wi-Fi Campus</h3>
+                                <p>High-speed internet connectivity across the entire campus</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Campus Stats -->
+                    <div class="campus-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="16">0</div>
+                            <div class="stat-label">Acres Campus</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="26">0</div>
+                            <div class="stat-label">Classrooms</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="750">0</div>
+                            <div class="stat-label">Auditorium Capacity</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="25">0</div>
+                            <div class="stat-label">+ Societies</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT PAGE -->
+        <section id="contact" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1 class="page-title">Contact Us</h1>
+                    <p class="page-subtitle">Get in Touch with SRCC</p>
+                </div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="container">
+                    <div class="contact-grid">
+                        <!-- Contact Information -->
+                        <div class="contact-info">
+                            <div class="contact-card hover-lift">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <h3 style="color: gold;">Address</h3>
+                                <p>University of Delhi<br>North Campus, Maurice Nagar<br>Delhi-110007, India</p>
+                            </div>
+                            
+                            <div class="contact-card hover-lift">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <h3 style="color: gold;">Phone Numbers</h3>
+                                <p>011-27667905<br>011-27666519</p>
+                            </div>
+                            
+                            <div class="contact-card hover-lift">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <h3 style="color: gold;">Email</h3>
+                                <p>principaloffice@srcc.du.ac.in</p>
+                            </div>
+                            
+                            <div class="contact-card hover-lift">
+                                <div class="contact-icon">
+                                    <i class="fas fa-subway"></i>
+                                </div>
+                                <h3 style="color: gold;">Metro Station</h3>
+                                <p>Vishwavidyalaya Station<br>(1 KM from campus)</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Form -->
+                        <div class="contact-form-section">
+                            <div class="contact-form-card">
+                                <h3>Send us a Message</h3>
+                                <form class="contact-form" id="contact-form">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label">Full Name</label>
+                                        <input type="text" id="name" name="name" class="form-control" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" id="email" name="email" class="form-control" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" id="phone" name="phone" class="form-control">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="subject" class="form-label">Subject</label>
+                                        <select id="subject" name="subject" class="form-control" required>
+                                            <option value="">Select Subject</option>
+                                            <option value="admission">Admission Inquiry</option>
+                                            <option value="academic">Academic Programs</option>
+                                            <option value="placement">Placement Information</option>
+                                            <option value="general">General Inquiry</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="message" class="form-label">Message</label>
+                                        <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                                    </div>
+                                    
+                                    <button type="submit" class="btn btn-primary btn-full-width">
+                                        <span>Send Message</span>
+                                        <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Map Section -->
+                    <div class="map-section">
+                        <h3 style="color: gold;">Find Us on Map</h3>
+                        <div class="map-placeholder">
+                            <i class="fas fa-map"></i>
+                            <p>Interactive map showing SRCC location at North Campus, Delhi University</p>
+                            <button class="btn btn-outline", style="color: blue;">View on Google Maps</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>SRCC</span>
+                    </div>
+                    <p>Excellence in Commerce Education Since 1926</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Academic</h4>
+                    <ul class="footer-links">
+                        <li><a href="#faculty">Faculty</a></li>
+                        <li><a href="#alumni">Alumni</a></li>
+                        <li><a href="#student-life">Student Life</a></li>
+                        <li><a href="#">Admissions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Maurice Nagar, Delhi-110007</p>
+                        <p><i class="fas fa-phone"></i> 011-27667905</p>
+                        <p><i class="fas fa-envelope"></i> principaloffice@srcc.du.ac.in</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 DREADX DEVS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="floating-btn" id="floating-btn">
+        <i class="fas fa-question-circle"></i>
+        <span class="floating-tooltip">Need Help?</span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
