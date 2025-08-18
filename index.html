@@ -1,27 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shri Ram College of Commerce - Excellence in Education Since 1926</title>
+    <title>FMA SRCC - Financial Management Association</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-    <!-- Cursor Trail -->
-    <canvas id="cursor-trail"></canvas>
-    
     <!-- Loading Screen -->
-    <div id="loading-screen">
-        <div class="loading-content">
-            <div class="loading-logo">
-                <div class="logo-animation">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="fma-logo-loader">
+                <div class="globe-animation"></div>
+                <h2>FMA SRCC</h2>
             </div>
-            <div class="loading-text">SHRI RAM COLLEGE OF COMMERCE</div>
-            <div class="loading-spinner"></div>
+            <div class="loading-text">
+                <span class="loading-word">Driving</span>
+                <span class="loading-word">Insight</span>
+                <span class="loading-word">Fueling</span>
+                <span class="loading-word">Change</span>
+            </div>
         </div>
     </div>
 
@@ -29,920 +34,1601 @@
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <img src="logo.png" alt="SRCC Logo" class="srcc-logo" />
-                <span class="logo-text">SHREE RAM COLLEGE</span>
+                <div class="logo-globe">
+                    <i class="fas fa-globe-americas"></i>
+                </div>
+                <div class="logo-text">
+                    <h3>FMA</h3>
+                    <span>SRCC</span>
+                </div>
             </div>
             <div class="nav-menu" id="nav-menu">
-                <a href="#home" class="nav-link active" data-page="home">
-                    <i class="fas fa-home"></i>
-                    <span>Home</span>
-                </a>
-                <a href="#about" class="nav-link" data-page="about">
-                    <i class="fas fa-info-circle"></i>
-                    <span>About Us</span>
-                </a>
-                <a href="#faculty" class="nav-link" data-page="faculty">
-                    <i class="fas fa-chalkboard-teacher"></i>
-                    <span>Faculty</span>
-                </a>
-                <a href="#alumni" class="nav-link" data-page="alumni">
-                    <i class="fas fa-users"></i>
-                    <span>Alumni</span>
-                </a>
-                <a href="#courses" class="nav-link" data-page="courses">
-                    <i class="fas fa-book-open"></i>
-                    <span>Courses</span>
-                </a>
-                <a href="#student-life" class="nav-link" data-page="student-life">
-                    <i class="fas fa-university"></i>
-                    <span>Student Life</span>
-                </a>
-                <a href="#contact" class="nav-link" data-page="contact">
-                    <i class="fas fa-envelope"></i>
-                    <span>Contact</span>
-                </a>
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <div class="nav-dropdown">
+                    <a href="#about" class="nav-link dropdown-toggle" data-section="about">
+                        About Us <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="#what-is-fma" class="dropdown-link">What is FMA</a>
+                        <a href="#initiatives" class="dropdown-link">Our Initiatives</a>
+                        <a href="#casebook" class="dropdown-link">Casebook</a>
+                        <a href="#case-competition" class="dropdown-link">Case Competition</a>
+                        <a href="#alumni" class="dropdown-link">Notable Alumni</a>
+                    </div>
+                </div>
+                <a href="#research" class="nav-link" data-section="research">Research & Publications</a>
+                <a href="#finance" class="nav-link" data-section="finance">Finance</a>
+                <a href="#consulting" class="nav-link" data-section="consulting">Consulting</a>
+                <a href="#marketing" class="nav-link" data-section="marketing">Marketing</a>
             </div>
-            <div class="nav-toggle" id="nav-toggle">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
         </div>
     </nav>
 
-    <!-- Main Content -->
-    <main id="main-content">
-        <!-- HOME PAGE -->
-        <section id="home" class="page active">
-            <div class="hero-section">
-                <div class="hero-background"></div>
-                <div class="hero-overlay"></div>
-                <div class="hero-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+            <div class="floating-elements">
+                <div class="float-icon" style="--delay: 0s"><i class="fas fa-chart-line"></i></div>
+                <div class="float-icon" style="--delay: 1s"><i class="fas fa-coins"></i></div>
+                <div class="float-icon" style="--delay: 2s"><i class="fas fa-handshake"></i></div>
+                <div class="float-icon" style="--delay: 3s"><i class="fas fa-lightbulb"></i></div>
+                <div class="float-icon" style="--delay: 4s"><i class="fas fa-users"></i></div>
+                <div class="float-icon" style="--delay: 5s"><i class="fas fa-trophy"></i></div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <i class="fas fa-globe-americas"></i>
+                    <span>Global Finance Community</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="title-line">Financial Management</span>
+                    <span class="title-line highlight">Association</span>
+                    <span class="title-subtitle">SRCC Chapter</span>
+                </h1>
+
+                <p class="hero-description">
+                    Driving Insight, Fueling Change - The global powerhouse igniting finance minds into visionary
+                    leaders through unmatched insight, innovation, and impact.
+                </p>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3000">0</span>
+                        <span class="stat-label">Members Worldwide</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="175">0</span>
+                        <span class="stat-label">Active Chapters</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="6">0</span>
+                        <span class="stat-label">Countries</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">
+                        <span>Join FMA</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-play"></i>
+                        <span>Watch Video</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card main-card">
+                    <div class="card-header">
+                        <div class="fma-logo">
+                            <div class="logo-circle">
+                                <i class="fas fa-globe-americas"></i>
+                            </div>
+                            <div class="logo-info">
+                                <h3>FMA</h3>
+                                <p>SRCC Chapter</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="impact-metrics">
+                            <div class="metric">
+                                <span class="metric-value">4000+</span>
+                                <span class="metric-label">Finance Academicians</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">100K+</span>
+                                <span class="metric-label">Case Registrations</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">35K+</span>
+                                <span class="metric-label">Social Media Followers</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-card floating-card card-1">
+                    <i class="fas fa-chart-bar"></i>
+                    <h4>Live Projects</h4>
+                    <p>24+ Active Projects</p>
+                </div>
+
+                <div class="hero-card floating-card card-2">
+                    <i class="fas fa-users"></i>
+                    <h4>SRCC Members</h4>
+                    <p>160+ Active Members</p>
+                </div>
+
+                <div class="hero-card floating-card card-3">
+                    <i class="fas fa-file-alt"></i>
+                    <h4>Reports</h4>
+                    <p>14 Research Reports</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Who Are We Section -->
+    <section id="who-we-are" class="who-we-are">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">About FMA SRCC</span>
+                <h2 class="section-title">Who Are We</h2>
+                <p class="section-subtitle">Empowering the next generation of finance leaders</p>
+            </div>
+
+            <div class="who-we-are-content">
+                <div class="content-text">
+                    <div class="text-block">
+                        <h3>Global Finance Powerhouse</h3>
+                        <p>FMA, SRCC is the global powerhouse igniting finance minds into visionary leaders through
+                            unmatched insight, innovation, and impact. We have connected over 3,000 student members
+                            across 175+ chapters in multiple countries and 300+ top universities each year.</p>
+                    </div>
+
+                    <div class="text-block">
+                        <h3>International Community</h3>
+                        <p>Members of FMA, SRCC gain access to a diverse, international community and networking
+                            opportunities that span multiple continents. Our network includes finance professionals,
+                            academicians, and industry experts from around the globe.</p>
+                    </div>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <h4>Global Network</h4>
+                            <p>Connect with finance professionals worldwide</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h4>Academic Excellence</h4>
+                            <p>Bridge theory and practical application</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h4>Innovation Hub</h4>
+                            <p>Driving financial innovation and research</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h4>Leadership</h4>
+                            <p>Developing visionary finance leaders</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-visual">
+                    <div class="visual-container">
+                        <div class="central-node">
+                            <div class="node-inner">
+                                <i class="fas fa-globe-americas"></i>
+                                <span>FMA SRCC</span>
+                            </div>
+                        </div>
+
+                        <div class="connection-nodes">
+                            <div class="connection-node node-1">
+                                <i class="fas fa-university"></i>
+                                <span>300+ Universities</span>
+                            </div>
+                            <div class="connection-node node-2">
+                                <i class="fas fa-users"></i>
+                                <span>3000+ Members</span>
+                            </div>
+                            <div class="connection-node node-3">
+                                <i class="fas fa-building"></i>
+                                <span>175+ Chapters</span>
+                            </div>
+                            <div class="connection-node node-4">
+                                <i class="fas fa-flag"></i>
+                                <span>6+ Countries</span>
+                            </div>
+                        </div>
+
+                        <svg class="connections-svg">
+                            <line class="connection-line line-1" x1="50%" y1="50%" x2="20%" y2="20%"></line>
+                            <line class="connection-line line-2" x1="50%" y1="50%" x2="80%" y2="20%"></line>
+                            <line class="connection-line line-3" x1="50%" y1="50%" x2="20%" y2="80%"></line>
+                            <line class="connection-line line-4" x1="50%" y1="50%" x2="80%" y2="80%"></line>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="research-process">
+                    <h3>Our Research Process</h3>
+                    <div class="process-timeline">
+                        <div class="process-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Topic Selection</h4>
+                                <p>Identifying relevant and impactful research areas</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Literature Review</h4>
+                                <p>Comprehensive analysis of existing research</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Data Collection</h4>
+                                <p>Gathering relevant data from multiple sources</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Analysis</h4>
+                                <p>Rigorous statistical and qualitative analysis</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <h4>Publication</h4>
+                                <p>Peer review and publication in journals</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Finance Section -->
+    <section id="finance" class="finance">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Finance Hub</span>
+                <h2 class="section-title">Finance Initiatives</h2>
+                <p class="section-subtitle">Hands-on experience in finance through real-world applications</p>
+            </div>
+
+            <div class="finance-content">
+                <div class="finance-intro">
+                    <h3>Practical Finance Experience</h3>
+                    <p>Through hands-on initiatives like managing a dynamic simulation fund, conducting live M&A reports
+                        and company valuations, and producing niche reference podcasts, our members gain unparalleled
+                        practical experience. These projects are designed to drive analytical rigor and strategic
+                        insight, empowering students to confidently navigate and innovate within the complex landscape
+                        of modern finance.</p>
+                </div>
+
+                <div class="finance-initiatives">
+                    <div class="initiative-card featured">
+                        <div class="card-header">
+                            <div class="initiative-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="initiative-badge">Featured</div>
+                        </div>
+                        <div class="card-content">
+                            <h4>Simulation Fund Management</h4>
+                            <p>Manage a $100K virtual portfolio with real market data and professional trading platforms
+                            </p>
+                            <div class="initiative-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">15%</span>
+                                    <span class="metric-label">Average Annual Returns</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">25</span>
+                                    <span class="metric-label">Active Fund Managers</span>
+                                </div>
+                            </div>
+                            <div class="initiative-features">
+                                <span class="feature-tag">Real-time Trading</span>
+                                <span class="feature-tag">Risk Management</span>
+                                <span class="feature-tag">Portfolio Analytics</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="initiative-card">
+                        <div class="card-header">
+                            <div class="initiative-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h4>M&A Advisory Services</h4>
+                            <p>Conduct comprehensive merger and acquisition analysis for real companies</p>
+                            <div class="initiative-stats">
+                                <span>12 M&A Reports Completed</span>
+                                <span>₹500Cr+ Deal Value Analyzed</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="initiative-card">
+                        <div class="card-header">
+                            <div class="initiative-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h4>Company Valuations</h4>
+                            <p>Detailed financial modeling and valuation of listed and unlisted companies</p>
+                            <div class="initiative-stats">
+                                <span>20+ Companies Valued</span>
+                                <span>DCF, Comparable Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="initiative-card">
+                        <div class="card-header">
+                            <div class="initiative-icon">
+                                <i class="fas fa-podcast"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h4>Finance Podcast Series</h4>
+                            <p>Weekly podcast covering market trends, investment strategies, and expert interviews</p>
+                            <div class="initiative-stats">
+                                <span>50+ Episodes</span>
+                                <span>10K+ Monthly Listeners</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="finance-tools">
+                    <h3>Tools & Technologies</h3>
+                    <div class="tools-grid">
+                        <div class="tool-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Bloomberg Terminal</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Reuters Eikon</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-table"></i>
+                            <span>Excel Financial Modeling</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-code"></i>
+                            <span>Python/R Analytics</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-database"></i>
+                            <span>SQL Databases</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Machine Learning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="finance-achievements">
+                    <h3>Recent Achievements</h3>
+                    <div class="achievements-list">
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h4>Best Student Portfolio</h4>
+                                <p>Won National Investment Competition 2024</p>
+                                <span class="achievement-date">Nov 2024</span>
+                            </div>
+                        </div>
+
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h4>Outstanding Research</h4>
+                                <p>Published in Journal of Financial Economics</p>
+                                <span class="achievement-date">Oct 2024</span>
+                            </div>
+                        </div>
+
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h4>Industry Recognition</h4>
+                                <p>Featured in Economic Times Student Edition</p>
+                                <span class="achievement-date">Sep 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consulting Section -->
+    <section id="consulting" class="consulting">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Strategy Hub</span>
+                <h2 class="section-title">Consulting & Strategy</h2>
+                <p class="section-subtitle">Transforming industry challenges into actionable solutions</p>
+            </div>
+
+            <div class="consulting-content">
+                <div class="consulting-hero">
                     <div class="hero-text">
-                        <h1 class="hero-title">
-                            <span class="typing-text"></span>
-                            <span class="cursor-blink">|</span>
-                        </h1>
-                        <p class="hero-subtitle fade-in-up" data-delay="1000">Excellence in Commerce Education Since 1926</p>
-                        <div class="hero-stats fade-in-up" data-delay="1500">
-                            <div class="stat-item">
-                                <span class="stat-number" data-target="90">0</span>
-                                <span class="stat-label">% Placement Rate</span>
+                        <h3>Finance Innovation Nexus</h3>
+                        <p>Stands at the nexus of finance innovation and real-world impact, empowering students to
+                            transform industry challenges into actionable solutions. Through live projects, expert
+                            mentorship, and immersive learning experiences, we connect future consultants with top-tier
+                            firms and equip them with the analytical, strategic, and leadership skills to thrive in
+                            global finance and business consulting.</p>
+
+                        <div class="consulting-stats">
+                            <div class="stat-box">
+                                <span class="stat-number">50+</span>
+                                <span class="stat-label">Consulting Projects</span>
                             </div>
-                            <div class="stat-item">
-                                <span class="stat-number" data-target="35">0</span>
-                                <span class="stat-label">LPA Highest Package</span>
+                            <div class="stat-box">
+                                <span class="stat-number">25+</span>
+                                <span class="stat-label">Corporate Partners</span>
                             </div>
-                            <div class="stat-item">
-                                <span class="stat-number" data-target="11">0</span>
-                                <span class="stat-label">NIRF Ranking</span>
+                            <div class="stat-box">
+                                <span class="stat-number">95%</span>
+                                <span class="stat-label">Client Satisfaction</span>
                             </div>
                         </div>
-                        <div class="hero-buttons fade-in-up" data-delay="2000">
-                            <button class="btn btn-primary explore-btn">
-                                <span>Explore SRCC</span>
-                                <i class="fas fa-arrow-right"></i>
-                            </button>
-                            <button class="btn btn-outline admission-btn">
-                                <span>Admissions</span>
-                                <i class="fas fa-external-link-alt"></i>
-                            </button>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="consulting-diagram">
+                            <div class="center-hub">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Strategy Hub</span>
+                            </div>
+
+                            <div class="consulting-areas">
+                                <div class="area financial-strategy">
+                                    <i class="fas fa-chart-pie"></i>
+                                    <span>Financial Strategy</span>
+                                </div>
+                                <div class="area digital-transform">
+                                    <i class="fas fa-digital-tachograph"></i>
+                                    <span>Digital Transformation</span>
+                                </div>
+                                <div class="area market-entry">
+                                    <i class="fas fa-globe"></i>
+                                    <span>Market Entry</span>
+                                </div>
+                                <div class="area operations">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>Operations</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="floating-elements">
-                    <div class="floating-icon" data-icon="fas fa-graduation-cap"></div>
-                    <div class="floating-icon" data-icon="fas fa-book"></div>
-                    <div class="floating-icon" data-icon="fas fa-trophy"></div>
-                    <div class="floating-icon" data-icon="fas fa-star"></div>
-                </div>
-            </div>
 
-            <!-- News Section -->
-            <div class="news-section">
-                <div class="container">
-                    <h2 class="section-title">Latest News & Updates</h2>
-                    <div class="news-grid">
-                        <div class="news-card hover-lift">
-                            <div class="news-date">December 2024</div>
-                            <h3>SRCC Placements 2024: Record 500+ Offers</h3>
-                            <p>College achieves 90% placement rate with highest package of ₹35 LPA</p>
-                            <button class="read-more-btn">Read More</button>
-                        </div>
-                        <div class="news-card hover-lift">
-                            <div class="news-date">March 2023</div>
-                            <h3>NAAC A++ Accreditation Renewed</h3>
-                            <p>SRCC receives A++ grading with CGPA of 3.75 in second cycle</p>
-                            <button class="read-more-btn">Read More</button>
-                        </div>
-                        <div class="news-card hover-lift">
-                            <div class="news-date">June 2023</div>
-                            <h3>India Today Ranking: #1 in Commerce</h3>
-                            <p>SRCC maintains top position in commerce education for fifth consecutive year</p>
-                            <button class="read-more-btn">Read More</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ABOUT US PAGE -->
-        <section id="about" class="page">
-            <div class="page-header">
-                <div class="container">
-                    <h1 class="page-title">About SRCC</h1>
-                    <p class="page-subtitle">90 Years of Excellence in Commerce Education</p>
-                </div>
-            </div>
-            
-            <div class="about-content">
-                <div class="container">
-                    <div class="about-grid">
-                        <div class="about-history card hover-lift">
-                            <div class="card-icon">
-                                <i class="fas fa-history"></i>
+                <div class="consulting-services">
+                    <h3>Our Consulting Services</h3>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-header">
+                                <i class="fas fa-chart-line"></i>
+                                <h4>Financial Strategy</h4>
                             </div>
-                            <h3 style="color: blue;">Our History</h3>
-                            <p>Founded in 1926 by the visionary Sir Shri Ram, SRCC has been a pioneer in commerce education in India. Our legacy spans over nine decades of academic excellence, producing leaders who have shaped the business landscape of the nation.</p>
+                            <div class="service-content">
+                                <p>Comprehensive financial planning, capital structure optimization, and strategic
+                                    investment advice.</p>
+                                <ul class="service-features">
+                                    <li>Financial Planning & Analysis</li>
+                                    <li>Capital Structure Design</li>
+                                    <li>Investment Strategy</li>
+                                    <li>Risk Assessment</li>
+                                </ul>
+                                <div class="service-metrics">
+                                    <span>15 Projects Completed</span>
+                                </div>
+                            </div>
                         </div>
-                        
-                        <div class="about-mission card hover-lift">
-                            <div class="card-icon">
+
+                        <div class="service-card">
+                            <div class="service-header">
+                                <i class="fas fa-rocket"></i>
+                                <h4>Digital Transformation</h4>
+                            </div>
+                            <div class="service-content">
+                                <p>Helping organizations leverage technology for competitive advantage and operational
+                                    efficiency.</p>
+                                <ul class="service-features">
+                                    <li>Digital Strategy Development</li>
+                                    <li>Technology Implementation</li>
+                                    <li>Process Automation</li>
+                                    <li>Data Analytics</li>
+                                </ul>
+                                <div class="service-metrics">
+                                    <span>12 Projects Completed</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-header">
                                 <i class="fas fa-bullseye"></i>
+                                <h4>Market Entry Strategy</h4>
                             </div>
-                            <h3 style="color: blue;">Our Mission</h3>
-                            <p>To provide world-class education in commerce and economics, fostering critical thinking, ethical values, and entrepreneurial spirit among students to create future business leaders and responsible citizens.</p>
+                            <div class="service-content">
+                                <p>Strategic guidance for companies entering new markets or launching new products.</p>
+                                <ul class="service-features">
+                                    <li>Market Research & Analysis</li>
+                                    <li>Competitive Intelligence</li>
+                                    <li>Go-to-Market Strategy</li>
+                                    <li>Partnership Development</li>
+                                </ul>
+                                <div class="service-metrics">
+                                    <span>10 Projects Completed</span>
+                                </div>
+                            </div>
                         </div>
-                        
-                        <div class="about-vision card hover-lift">
-                            <div class="card-icon">
-                                <i class="fas fa-eye"></i>
+
+                        <div class="service-card">
+                            <div class="service-header">
+                                <i class="fas fa-cogs"></i>
+                                <h4>Operations Excellence</h4>
                             </div>
-                            <h3 style="color: blue;">Our Vision</h3>
-                            <p>To be a globally recognized institution of excellence in commerce education, contributing to society through innovative teaching, research, and community engagement while maintaining our commitment to holistic development.</p>
+                            <div class="service-content">
+                                <p>Optimizing operational processes to improve efficiency, reduce costs, and enhance
+                                    quality.</p>
+                                <ul class="service-features">
+                                    <li>Process Optimization</li>
+                                    <li>Supply Chain Management</li>
+                                    <li>Quality Management</li>
+                                    <li>Cost Reduction</li>
+                                </ul>
+                                <div class="service-metrics">
+                                    <span>13 Projects Completed</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                    
-                    <div class="achievements-section">
-                        <h2 class="section-title">Our Achievements</h2>
-                        <div class="achievements-grid">
-                            <div class="achievement-item slide-in-left">
-                                <div class="achievement-icon">
-                                    <i class="fas fa-trophy"></i>
-                                </div>
-                                <div class="achievement-content">
-                                    <h4>NAAC A++ Accreditation</h4>
-                                    <p>Achieved with CGPA of 3.75, reflecting our commitment to quality education</p>
-                                </div>
+                </div>
+
+                <div class="consulting-methodology">
+                    <h3>Our Methodology</h3>
+                    <div class="methodology-steps">
+                        <div class="step-card">
+                            <div class="step-icon">
+                                <div class="step-number">1</div>
+                                <i class="fas fa-search"></i>
                             </div>
-                            
-                            <div class="achievement-item slide-in-right">
-                                <div class="achievement-icon">
-                                    <i class="fas fa-medal"></i>
-                                </div>
-                                <div class="achievement-content">
-                                    <h4>NIRF Ranking #11</h4>
-                                    <p>Consistently ranked among top colleges in India for academic excellence</p>
-                                </div>
+                            <div class="step-content">
+                                <h4>Discovery</h4>
+                                <p>Understanding client needs, challenges, and objectives through comprehensive analysis
+                                </p>
                             </div>
-                            
-                            <div class="achievement-item slide-in-left">
-                                <div class="achievement-icon">
+                        </div>
+
+                        <div class="step-card">
+                            <div class="step-icon">
+                                <div class="step-number">2</div>
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="step-content">
+                                <h4>Strategy Development</h4>
+                                <p>Creating innovative solutions tailored to specific business requirements</p>
+                            </div>
+                        </div>
+
+                        <div class="step-card">
+                            <div class="step-icon">
+                                <div class="step-number">3</div>
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <div class="step-content">
+                                <h4>Implementation</h4>
+                                <p>Supporting clients through the execution phase with hands-on guidance</p>
+                            </div>
+                        </div>
+
+                        <div class="step-card">
+                            <div class="step-icon">
+                                <div class="step-number">4</div>
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <div class="step-content">
+                                <h4>Measurement</h4>
+                                <p>Tracking results and optimizing strategies for continuous improvement</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-testimonials">
+                    <h3>Client Testimonials</h3>
+                    <div class="testimonials-slider">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"FMA SRCC's consulting team provided exceptional strategic insights that helped us
+                                    optimize our financial structure and improve our market position significantly."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <h5>Fintech Startup CEO</h5>
+                                    <span>Series A Funding Advisory</span>
+                                </div>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
                                     <i class="fas fa-star"></i>
                                 </div>
-                                <div class="achievement-content">
-                                    <h4>India Today #1 Commerce</h4>
-                                    <p>Ranked #1 in Commerce for 5 consecutive years by India Today</p>
-                                </div>
-                            </div>
-                            
-                            <div class="achievement-item slide-in-right">
-                                <div class="achievement-icon">
-                                    <i class="fas fa-landmark"></i>
-                                </div>
-                                <div class="achievement-content">
-                                    <h4>Heritage Building Status</h4>
-                                    <p>Recognized as heritage building by Delhi Government for architectural significance</p>
-                                </div>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- FACULTY PAGE -->
-        <section id="faculty" class="page">
-            <div class="page-header">
-                <div class="container">
-                    <h1 class="page-title">Our Faculty</h1>
-                    <p class="page-subtitle">Distinguished Educators Shaping Future Leaders</p>
-                </div>
-            </div>
-            
-            <div class="faculty-content">
-                <div class="container">
-                    <!-- Principal -->
-                    <div class="principal-section">
-                        <div class="principal-card hover-lift">
-                            <div class="faculty-avatar">
-                                <i class="fas fa-user-tie"></i>
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"The team's analytical rigor and fresh perspective brought innovative solutions to
+                                    our operational challenges. Highly recommend their consulting services."</p>
                             </div>
-                            <div class="faculty-info">
-                                <h3>Prof. Simrit Kaur</h3>
-                                <div class="faculty-position">Principal</div>
-                                <div class="faculty-qualification">Ph.D.(FMS,DU), M.Phil (DU), M.A. Economics (DSE,DU)</div>
-                                <p>Leading SRCC with vision and dedication towards academic excellence and holistic student development.</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Commerce Department -->
-                    <div class="department-section">
-                        <h2 class="department-title">Commerce Department</h2>
-                        <div class="faculty-grid">
-                            <div class="faculty-card hover-lift">
-                                <div class="faculty-avatar">
-                                    <i class="fas fa-user"></i>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <h5>Manufacturing Company CFO</h5>
+                                    <span>Operations Excellence Project</span>
                                 </div>
-                                <div class="faculty-info">
-                                    <h4>Prof. Deepashree</h4>
-                                    <div class="faculty-position">Professor</div>
-                                    <div class="faculty-qualification">M.B.E., M.Phil., Ph.D.</div>
-                                </div>
-                            </div>
-                            
-                            <div class="faculty-card hover-lift">
-                                <div class="faculty-avatar">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <div class="faculty-info">
-                                    <h4>Prof. Suman Bhakri</h4>
-                                    <div class="faculty-position">Professor</div>
-                                    <div class="faculty-qualification">M.B.E., M.Phil., Ph.D.</div>
-                                </div>
-                            </div>
-                            
-                            <div class="faculty-card hover-lift">
-                                <div class="faculty-avatar">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <div class="faculty-info">
-                                    <h4>Prof. Rachna Jawa</h4>
-                                    <div class="faculty-position">Professor</div>
-                                    <div class="faculty-qualification">M.Com., M.Phil., Ph.D.</div>
-                                </div>
-                            </div>
-                            
-                            <div class="faculty-card hover-lift">
-                                <div class="faculty-avatar">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <div class="faculty-info">
-                                    <h4>Dr. Amit Sachdeva</h4>
-                                    <div class="faculty-position">Associate Professor</div>
-                                    <div class="faculty-qualification">M.Com., M.Phil., M.B.A., Ph.D.</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Economics Department -->
-                    <div class="department-section">
-                        <h2 class="department-title">Economics Department</h2>
-                        <div class="faculty-grid">
-                            <div class="faculty-card hover-lift">
-                                <div class="faculty-avatar">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <div class="faculty-info">
-                                    <h4>Prof. Ritu Ranjan</h4>
-                                    <div class="faculty-position">Professor</div>
-                                    <div class="faculty-qualification">M.A., M.Phil., Ph.D.</div>
-                                </div>
-                            </div>
-                            
-                            <div class="faculty-card hover-lift">
-                                <div class="faculty-avatar">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <div class="faculty-info">
-                                    <h4>Dr. Rajiv Jha</h4>
-                                    <div class="faculty-position">Associate Professor</div>
-                                    <div class="faculty-qualification">M.A., M.Phil., Ph.D.</div>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- ALUMNI PAGE -->
-        <section id="alumni" class="page">
-            <div class="page-header">
-                <div class="container">
-                    <h1 class="page-title">Notable Alumni</h1>
-                    <p class="page-subtitle">SRCC Graduates Making a Difference</p>
-                </div>
+    <!-- Marketing Section -->
+    <section id="marketing" class="marketing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Brand Hub</span>
+                <h2 class="section-title">Marketing & Outreach</h2>
+                <p class="section-subtitle">Amplifying FMA's voice through strategic communications</p>
             </div>
-            
-            <div class="alumni-content">
-                <div class="container">
-                    <div class="alumni-grid">
-                        <div class="alumni-card hover-lift">
-                            <div class="alumni-avatar">
-                                <i class="fas fa-user-tie"></i>
-                            </div>
-                            <div class="alumni-info">
-                                <h3>Arun Jaitley</h3>
-                                <div class="alumni-achievement">Former Finance Minister of India</div>
-                                <div class="alumni-batch">Batch of 1973</div>
-                                <p>Distinguished politician and lawyer who served as Finance Minister and played a crucial role in India's economic reforms.</p>
-                            </div>
-                        </div>
-                        
-                        <div class="alumni-card hover-lift">
-                            <div class="alumni-avatar">
-                                <i class="fas fa-user-tie"></i>
-                            </div>
-                            <div class="alumni-info">
-                                <h3>Anshu Jain</h3>
-                                <div class="alumni-achievement">Former Co-CEO, Deutsche Bank</div>
-                                <div class="alumni-batch">Batch of 1980s</div>
-                                <p>Global banking leader who led Deutsche Bank and made significant contributions to international finance.</p>
-                            </div>
-                        </div>
-                        
-                        <div class="alumni-card hover-lift">
-                            <div class="alumni-avatar">
-                                <i class="fas fa-film"></i>
-                            </div>
-                            <div class="alumni-info">
-                                <h3>Nimrat Kaur</h3>
-                                <div class="alumni-achievement">Bollywood Actress</div>
-                                <div class="alumni-batch">Batch of 2003</div>
-                                <p>Acclaimed actress known for films like 'The Lunchbox' and 'Airlift', bringing Indian cinema to global recognition.</p>
-                            </div>
-                        </div>
-                        
-                        <div class="alumni-card hover-lift">
-                            <div class="alumni-avatar">
-                                <i class="fas fa-film"></i>
-                            </div>
-                            <div class="alumni-info">
-                                <h3>Gulshan Grover</h3>
-                                <div class="alumni-achievement">Bollywood Actor</div>
-                                <div class="alumni-batch">Batch of 1970s</div>
-                                <p>Veteran actor with over 400 films in multiple languages, known internationally as the 'Bad Man' of Bollywood.</p>
-                            </div>
-                        </div>
-                        
-                        <div class="alumni-card hover-lift">
-                            <div class="alumni-avatar">
-                                <i class="fas fa-video"></i>
-                            </div>
-                            <div class="alumni-info">
-                                <h3>Rakeysh Omprakash Mehra</h3>
-                                <div class="alumni-achievement">Film Director</div>
-                                <div class="alumni-batch">Batch of 1980s</div>
-                                <p>Award-winning director of critically acclaimed films like 'Rang De Basanti' and 'Bhaag Milkha Bhaag'.</p>
-                            </div>
-                        </div>
-                        
-                        <div class="alumni-card hover-lift">
-                            <div class="alumni-avatar">
-                                <i class="fas fa-mobile-alt"></i>
-                            </div>
-                            <div class="alumni-info">
-                                <h3>Manoj Kohli</h3>
-                                <div class="alumni-achievement">Former CEO, Bharti Airtel</div>
-                                <div class="alumni-batch">Batch of 1980s</div>
-                                <p>Telecommunications industry leader who played a key role in India's mobile revolution as CEO of Bharti Airtel.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- COURSES PAGE -->
-        <section id="courses" class="page">
-            <div class="page-header">
-                <div class="container">
-                    <h1 class="page-title">Our Courses</h1>
-                    <p class="page-subtitle">Comprehensive Programs for Future Leaders</p>
+            <div class="marketing-content">
+                <div class="marketing-intro">
+                    <h3>Strategic Communications</h3>
+                    <p>We amplify FMA's voice by crafting compelling narratives and strategic communications that
+                        connect, inspire, and engage diverse finance communities. Through innovative campaigns, media
+                        relations, and dynamic storytelling, we shape perceptions and drive impactful dialogue across
+                        platforms, empowering students with cutting-edge communication skills and real-world influence.
+                    </p>
                 </div>
-            </div>
-            
-            <div class="courses-content">
-                <div class="container">
-                    <!-- Undergraduate Courses -->
-                    <div class="courses-section">
-                        <h2 class="section-title">Undergraduate Programs</h2>
-                        <div class="courses-grid">
-                            <div class="course-card hover-lift">
-                                <div class="course-header">
-                                    <div class="course-icon">
-                                        <i class="fas fa-chart-line"></i>
-                                    </div>
-                                    <h3>B.Com (Honours)</h3>
-                                </div>
-                                <div class="course-details">
-                                    <div class="course-info">
-                                        <span class="info-label">Duration:</span>
-                                        <span class="info-value">3 years</span>
-                                    </div>
-                                    <div class="course-info">
-                                        <span class="info-label">Fees:</span>
-                                        <span class="info-value">₹87,700</span>
-                                    </div>
-                                    <div class="course-info">
-                                        <span class="info-label">Eligibility:</span>
-                                        <span class="info-value">10+2 with Commerce/Math</span>
-                                    </div>
-                                </div>
-                                <div class="course-description">
-                                    <p>Comprehensive program covering accounting, finance, business law, and economics with focus on practical applications.</p>
-                                </div>
-                            </div>
-                            
-                            <div class="course-card hover-lift">
-                                <div class="course-header">
-                                    <div class="course-icon">
-                                        <i class="fas fa-chart-pie"></i>
-                                    </div>
-                                    <h3>B.A. (Honours) Economics</h3>
-                                </div>
-                                <div class="course-details">
-                                    <div class="course-info">
-                                        <span class="info-label">Duration:</span>
-                                        <span class="info-value">3 years</span>
-                                    </div>
-                                    <div class="course-info">
-                                        <span class="info-label">Fees:</span>
-                                        <span class="info-value">₹87,700</span>
-                                    </div>
-                                    <div class="course-info">
-                                        <span class="info-label">Eligibility:</span>
-                                        <span class="info-value">10+2 with Economics/Math</span>
-                                    </div>
-                                </div>
-                                <div class="course-description">
-                                    <p>In-depth study of economic theories, policies, and their applications in real-world scenarios with analytical focus.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Postgraduate Courses -->
-                    <div class="courses-section">
-                        <h2 class="section-title">Postgraduate Programs</h2>
-                        <div class="courses-grid">
-                            <div class="course-card hover-lift">
-                                <div class="course-header">
-                                    <div class="course-icon">
-                                        <i class="fas fa-graduation-cap"></i>
-                                    </div>
-                                    <h3>M.Com</h3>
-                                </div>
-                                <div class="course-details">
-                                    <div class="course-info">
-                                        <span class="info-label">Duration:</span>
-                                        <span class="info-value">2 years</span>
-                                    </div>
-                                    <div class="course-info">
-                                        <span class="info-label">Eligibility:</span>
-                                        <span class="info-value">Bachelor's in Commerce</span>
-                                    </div>
-                                </div>
-                                <div class="course-description">
-                                    <p>Advanced study in commerce with specialization options and research components for academic excellence.</p>
-                                </div>
-                            </div>
-                            
-                            <div class="course-card hover-lift">
-                                <div class="course-header">
-                                    <div class="course-icon">
-                                        <i class="fas fa-calculator"></i>
-                                    </div>
-                                    <h3>M.A. Economics</h3>
-                                </div>
-                                <div class="course-details">
-                                    <div class="course-info">
-                                        <span class="info-label">Duration:</span>
-                                        <span class="info-value">2 years</span>
-                                    </div>
-                                    <div class="course-info">
-                                        <span class="info-label">Eligibility:</span>
-                                        <span class="info-value">Bachelor's in Economics</span>
-                                    </div>
-                                </div>
-                                <div class="course-description">
-                                    <p>Advanced economic analysis and research methodology for careers in policy, research, and academia.</p>
-                                </div>
-                            </div>
-                            
-                            <div class="course-card hover-lift">
-                                <div class="course-header">
-                                    <div class="course-icon">
-                                        <i class="fas fa-globe"></i>
-                                    </div>
-                                    <h3>PG Diploma in GBO</h3>
-                                </div>
-                                <div class="course-details">
-                                    <div class="course-info">
-                                        <span class="info-label">Duration:</span>
-                                        <span class="info-value">2 years</span>
-                                    </div>
-                                    <div class="course-info">
-                                        <span class="info-label">Fees:</span>
-                                        <span class="info-value">₹3.2 Lakh</span>
-                                    </div>
-                                    <div class="course-info">
-                                        <span class="info-label">Eligibility:</span>
-                                        <span class="info-value">Graduation with 50%</span>
-                                    </div>
-                                </div>
-                                <div class="course-description">
-                                    <p>Global Business Operations program focusing on international trade, finance, and business management.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Placement Statistics -->
-                    <div class="placement-section">
-                        <h2 class="section-title">Placement Statistics</h2>
-                        <div class="placement-stats">
-                            <div class="stat-card hover-lift">
-                                <div class="stat-icon">
-                                    <i class="fas fa-briefcase"></i>
-                                </div>
-                                <div class="stat-number" data-target="90">0</div>
-                                <div class="stat-label">% Placement Rate</div>
-                            </div>
-                            
-                            <div class="stat-card hover-lift">
-                                <div class="stat-icon">
-                                    <i class="fas fa-money-bill-wave"></i>
-                                </div>
-                                <div class="stat-number" data-target="35">0</div>
-                                <div class="stat-label">LPA Highest Package</div>
-                            </div>
-                            
-                            <div class="stat-card hover-lift">
-                                <div class="stat-icon">
-                                    <i class="fas fa-chart-bar"></i>
-                                </div>
-                                <div class="stat-number" data-target="8.63">0</div>
-                                <div class="stat-label">LPA Average Package</div>
-                            </div>
-                            
-                            <div class="stat-card hover-lift">
-                                <div class="stat-icon">
-                                    <i class="fas fa-handshake"></i>
-                                </div>
-                                <div class="stat-number" data-target="500">0</div>
-                                <div class="stat-label">+ Job Offers</div>
-                            </div>
-                        </div>
-                        
-                        <div class="top-recruiters">
-                            <h3>Top Recruiters</h3>
-                            <div class="recruiters-list">
-                                <span class="recruiter-tag">McKinsey & Company</span>
-                                <span class="recruiter-tag">Boston Consulting Group</span>
-                                <span class="recruiter-tag">Bain & Company</span>
-                                <span class="recruiter-tag">Deloitte</span>
-                                <span class="recruiter-tag">EY</span>
-                                <span class="recruiter-tag">KPMG</span>
-                                <span class="recruiter-tag">Goldman Sachs</span>
-                                <span class="recruiter-tag">JP Morgan</span>
-                                <span class="recruiter-tag">Google</span>
-                                <span class="recruiter-tag">Microsoft</span>
-                                <span class="recruiter-tag">Accenture</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- STUDENT LIFE PAGE -->
-        <section id="student-life" class="page">
-            <div class="page-header">
-                <div class="container">
-                    <h1 class="page-title">Student Life at SRCC</h1>
-                    <p class="page-subtitle">Beyond Academics - A Holistic Experience</p>
-                </div>
-            </div>
-            
-            <div class="student-life-content">
-                <div class="container">
-                    <!-- Societies Section -->
-                    <div class="societies-section">
-                        <h2 class="section-title">Student Societies & Clubs</h2>
-                        <div class="societies-grid">
-                            <div class="society-card hover-lift">
-                                <div class="society-icon">
-                                    <i class="fas fa-lightbulb"></i>
-                                </div>
-                                <h3 style="color: burlywood;">Enactus SRCC</h3>
-                                <div class="society-category">Social Entrepreneurship</div>
-                                <p>Community development projects and social impact initiatives</p>
+                <div class="marketing-pillars">
+                    <div class="pillar-card">
+                        <div class="pillar-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <h4>Social Media Campaigns</h4>
+                        <p>Engaging content strategies across Instagram, LinkedIn, and Twitter to build community and
+                            drive engagement.</p>
+                        <div class="pillar-metrics">
+                            <span>35K+ Followers</span>
+                            <span>500% Growth</span>
+                        </div>
+
+                        <div class="campaign-highlights">
+                            <div class="campaign-item">
+                                <i class="fas fa-hashtag"></i>
+                                <span>#FinanceWithFMA - Weekly finance tips</span>
                             </div>
-                            
-                            <div class="society-card hover-lift">
-                                <div class="society-icon">
+                            <div class="campaign-item">
+                                <i class="fas fa-hashtag"></i>
+                                <span>#SRCCStories - Student success stories</span>
+                            </div>
+                            <div class="campaign-item">
+                                <i class="fas fa-hashtag"></i>
+                                <span>#MarketMondays - Market analysis posts</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>LinkedIn Outreach</h4>
+                        <p>Professional networking and thought leadership content to connect with industry
+                            professionals.</p>
+                        <div class="pillar-metrics">
+                            <span>10K+ Connections</span>
+                            <span>50+ Industry Partners</span>
+                        </div>
+
+                        <div class="outreach-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-handshake"></i>
+                                <span>Corporate Partnerships</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-microphone"></i>
+                                <span>Speaking Opportunities</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-network-wired"></i>
+                                <span>Alumni Network</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h4>Sponsorships & KPIs</h4>
+                        <p>Strategic partnerships with leading financial institutions and measurement of campaign
+                            effectiveness.</p>
+                        <div class="pillar-metrics">
+                            <span>15+ Sponsors</span>
+                            <span>₹25L+ Value</span>
+                        </div>
+
+                        <div class="sponsors-grid">
+                            <div class="sponsor-item">
+                                <div class="sponsor-logo">
+                                    <i class="fas fa-university"></i>
+                                </div>
+                                <span>Major Banks</span>
+                            </div>
+                            <div class="sponsor-item">
+                                <div class="sponsor-logo">
                                     <i class="fas fa-chart-line"></i>
                                 </div>
-                                <h3 style="color: burlywood;">Economics Society</h3>
-                                <div class="society-category">Academic</div>
-                                <p>Economic debates, seminars, and guest lectures by renowned economists</p>
+                                <span>Consulting Firms</span>
                             </div>
-                            
-                            <div class="society-card hover-lift">
-                                <div class="society-icon">
-                                    <i class="fas fa-coins"></i>
+                            <div class="sponsor-item">
+                                <div class="sponsor-logo">
+                                    <i class="fas fa-rocket"></i>
                                 </div>
-                                <h3 style="color: burlywood;">Finance & Investment Cell</h3>
-                                <div class="society-category">Professional</div>
-                                <p>Financial education, investment strategies, and market analysis</p>
+                                <span>Fintech Companies</span>
                             </div>
-                            
-                            <div class="society-card hover-lift">
-                                <div class="society-icon">
-                                    <i class="fas fa-theater-masks"></i>
-                                </div>
-                                <h3 style="color: burlywood;">Dramatics Society</h3>
-                                <div class="society-category">Cultural</div>
-                                <p>Theatre performances, plays, and dramatic arts</p>
-                            </div>
-                            
-                            <div class="society-card hover-lift">
-                                <div class="society-icon">
-                                    <i class="fas fa-microphone"></i>
-                                </div>
-                                <h3 style="color: burlywood;">Debating Society</h3>
-                                <div class="society-category">Literary</div>
-                                <p>Parliamentary debates, public speaking, and oratory skills</p>
-                            </div>
-                            
-                            <div class="society-card hover-lift">
-                                <div class="society-icon">
-                                    <i class="fas fa-hands-helping"></i>
-                                </div>
-                                <h3 style="color: burlywood;">NSS SRCC</h3>
-                                <div class="society-category">Service</div>
-                                <p>Community service and nation-building activities</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Infrastructure Section -->
-                    <div class="infrastructure-section">
-                        <h2 class="section-title">Campus Infrastructure</h2>
-                        <div class="infrastructure-grid">
-                            <div class="facility-card hover-lift">
-                                <div class="facility-icon">
-                                    <i class="fas fa-book"></i>
-                                </div>
-                                <h3 style="color: gold;">Digital Library</h3>
-                                <p>74,000+ books and 80+ journals with digital access</p>
-                            </div>
-                            
-                            <div class="facility-card hover-lift">
-                                <div class="facility-icon">
-                                    <i class="fas fa-swimming-pool"></i>
-                                </div>
-                                <h3 style="color: gold;">Swimming Pool</h3>
-                                <p>Olympic-size swimming pool for fitness and competitions</p>
-                            </div>
-                            
-                            <div class="facility-card hover-lift">
-                                <div class="facility-icon">
-                                    <i class="fas fa-dumbbell"></i>
-                                </div>
-                                <h3 style="color: gold;">Gymnasium</h3>
-                                <p>Fully equipped fitness center with modern equipment</p>
-                            </div>
-                            
-                            <div class="facility-card hover-lift">
-                                <div class="facility-icon">
-                                    <i class="fas fa-futbol"></i>
-                                </div>
-                                <h3 style="color: gold;">Sports Complex</h3>
-                                <p>Multi-sport stadium with 1200 seating capacity</p>
-                            </div>
-                            
-                            <div class="facility-card hover-lift">
-                                <div class="facility-icon">
-                                    <i class="fas fa-bed"></i>
-                                </div>
-                                <h3 style="color: gold;">Hostels</h3>
-                                <p>Separate hostels for boys (150) and girls (53) with modern amenities</p>
-                            </div>
-                            
-                            <div class="facility-card hover-lift">
-                                <div class="facility-icon">
-                                    <i class="fas fa-wifi"></i>
-                                </div>
-                                <h3 style="color: gold;">Wi-Fi Campus</h3>
-                                <p>High-speed internet connectivity across the entire campus</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Campus Stats -->
-                    <div class="campus-stats">
-                        <div class="stat-item">
-                            <div class="stat-number" data-target="16">0</div>
-                            <div class="stat-label">Acres Campus</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number" data-target="26">0</div>
-                            <div class="stat-label">Classrooms</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number" data-target="750">0</div>
-                            <div class="stat-label">Auditorium Capacity</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number" data-target="25">0</div>
-                            <div class="stat-label">+ Societies</div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
 
-        <!-- CONTACT PAGE -->
-        <section id="contact" class="page">
-            <div class="page-header">
-                <div class="container">
-                    <h1 class="page-title">Contact Us</h1>
-                    <p class="page-subtitle">Get in Touch with SRCC</p>
-                </div>
-            </div>
-            
-            <div class="contact-content">
-                <div class="container">
-                    <div class="contact-grid">
-                        <!-- Contact Information -->
-                        <div class="contact-info">
-                            <div class="contact-card hover-lift">
-                                <div class="contact-icon">
-                                    <i class="fas fa-map-marker-alt"></i>
+                <div class="marketing-campaigns">
+                    <h3>Recent Campaigns</h3>
+                    <div class="campaigns-grid">
+                        <div class="campaign-card">
+                            <div class="campaign-image">
+                                <div class="campaign-overlay">
+                                    <i class="fab fa-instagram"></i>
                                 </div>
-                                <h3 style="color: gold;">Address</h3>
-                                <p>University of Delhi<br>North Campus, Maurice Nagar<br>Delhi-110007, India</p>
                             </div>
-                            
-                            <div class="contact-card hover-lift">
-                                <div class="contact-icon">
-                                    <i class="fas fa-phone"></i>
+                            <div class="campaign-content">
+                                <h4>Finance Awareness Week</h4>
+                                <p>7-day social media campaign educating students about financial literacy</p>
+                                <div class="campaign-results">
+                                    <span>2M+ Reach</span>
+                                    <span>50K+ Engagement</span>
+                                    <span>1K+ New Followers</span>
                                 </div>
-                                <h3 style="color: gold;">Phone Numbers</h3>
-                                <p>011-27667905<br>011-27666519</p>
-                            </div>
-                            
-                            <div class="contact-card hover-lift">
-                                <div class="contact-icon">
-                                    <i class="fas fa-envelope"></i>
-                                </div>
-                                <h3 style="color: gold;">Email</h3>
-                                <p>principaloffice@srcc.du.ac.in</p>
-                            </div>
-                            
-                            <div class="contact-card hover-lift">
-                                <div class="contact-icon">
-                                    <i class="fas fa-subway"></i>
-                                </div>
-                                <h3 style="color: gold;">Metro Station</h3>
-                                <p>Vishwavidyalaya Station<br>(1 KM from campus)</p>
                             </div>
                         </div>
-                        
-                        <!-- Contact Form -->
-                        <div class="contact-form-section">
-                            <div class="contact-form-card">
-                                <h3>Send us a Message</h3>
-                                <form class="contact-form" id="contact-form">
-                                    <div class="form-group">
-                                        <label for="name" class="form-label">Full Name</label>
-                                        <input type="text" id="name" name="name" class="form-control" required>
-                                    </div>
-                                    
-                                    <div class="form-group">
-                                        <label for="email" class="form-label">Email Address</label>
-                                        <input type="email" id="email" name="email" class="form-control" required>
-                                    </div>
-                                    
-                                    <div class="form-group">
-                                        <label for="phone" class="form-label">Phone Number</label>
-                                        <input type="tel" id="phone" name="phone" class="form-control">
-                                    </div>
-                                    
-                                    <div class="form-group">
-                                        <label for="subject" class="form-label">Subject</label>
-                                        <select id="subject" name="subject" class="form-control" required>
-                                            <option value="">Select Subject</option>
-                                            <option value="admission">Admission Inquiry</option>
-                                            <option value="academic">Academic Programs</option>
-                                            <option value="placement">Placement Information</option>
-                                            <option value="general">General Inquiry</option>
-                                        </select>
-                                    </div>
-                                    
-                                    <div class="form-group">
-                                        <label for="message" class="form-label">Message</label>
-                                        <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
-                                    </div>
-                                    
-                                    <button type="submit" class="btn btn-primary btn-full-width">
-                                        <span>Send Message</span>
-                                        <i class="fas fa-paper-plane"></i>
-                                    </button>
-                                </form>
+
+                        <div class="campaign-card">
+                            <div class="campaign-image">
+                                <div class="campaign-overlay">
+                                    <i class="fab fa-linkedin"></i>
+                                </div>
+                            </div>
+                            <div class="campaign-content">
+                                <h4>Industry Insights Series</h4>
+                                <p>Weekly LinkedIn posts featuring finance industry professionals and their insights</p>
+                                <div class="campaign-results">
+                                    <span>500K+ Impressions</span>
+                                    <span>10K+ Interactions</span>
+                                    <span>25 Guest Experts</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="campaign-card">
+                            <div class="campaign-image">
+                                <div class="campaign-overlay">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                            </div>
+                            <div class="campaign-content">
+                                <h4>Case Competition Promotion</h4>
+                                <p>Multi-platform campaign promoting our annual case competition</p>
+                                <div class="campaign-results">
+                                    <span>100K+ Registrations</span>
+                                    <span>500+ Universities</span>
+                                    <span>50+ Countries</span>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    
-                    <!-- Map Section -->
-                    <div class="map-section">
-                        <h3 style="color: gold;">Find Us on Map</h3>
-                        <div class="map-placeholder">
-                            <i class="fas fa-map"></i>
-                            <p>Interactive map showing SRCC location at North Campus, Delhi University</p>
-                            <button class="btn btn-outline", style="color: blue;">View on Google Maps</button>
+                </div>
+
+                <div class="content-strategy">
+                    <h3>Content Strategy</h3>
+                    <div class="strategy-framework">
+                        <div class="framework-item">
+                            <div class="framework-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h4>Target Audience</h4>
+                            <ul>
+                                <li>Finance Students</li>
+                                <li>Industry Professionals</li>
+                                <li>Academic Researchers</li>
+                                <li>Potential Sponsors</li>
+                            </ul>
+                        </div>
+
+                        <div class="framework-item">
+                            <div class="framework-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <h4>Content Types</h4>
+                            <ul>
+                                <li>Educational Posts</li>
+                                <li>Success Stories</li>
+                                <li>Market Updates</li>
+                                <li>Event Promotions</li>
+                            </ul>
+                        </div>
+
+                        <div class="framework-item">
+                            <div class="framework-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <h4>Publishing Schedule</h4>
+                            <ul>
+                                <li>Daily Instagram Stories</li>
+                                <li>3x/week Feed Posts</li>
+                                <li>Weekly LinkedIn Articles</li>
+                                <li>Monthly Newsletter</li>
+                            </ul>
+                        </div>
+
+                        <div class="framework-item">
+                            <div class="framework-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <h4>Performance Metrics</h4>
+                            <ul>
+                                <li>Reach & Impressions</li>
+                                <li>Engagement Rate</li>
+                                <li>Follower Growth</li>
+                                <li>Conversion Rate</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reports-section">
+                    <h3>Reports & Analytics</h3>
+                    <div class="reports-grid">
+                        <div class="report-card">
+                            <div class="report-header">
+                                <i class="fas fa-chart-line"></i>
+                                <h4>Monthly Performance Report</h4>
+                            </div>
+                            <div class="report-preview">
+                                <p>Comprehensive analysis of social media performance, campaign effectiveness, and
+                                    audience growth metrics.</p>
+                                <div class="report-stats">
+                                    <div class="report-stat">
+                                        <span class="stat-label">Avg. Engagement</span>
+                                        <span class="stat-value">8.5%</span>
+                                    </div>
+                                    <div class="report-stat">
+                                        <span class="stat-label">Monthly Growth</span>
+                                        <span class="stat-value">12%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="report-actions">
+                                <button class="btn-download">
+                                    <i class="fas fa-download"></i>
+                                    Download Report
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="report-card">
+                            <div class="report-header">
+                                <i class="fas fa-users"></i>
+                                <h4>Audience Insights Report</h4>
+                            </div>
+                            <div class="report-preview">
+                                <p>Detailed demographic analysis of our audience across all platforms with behavioral
+                                    insights.</p>
+                                <div class="report-stats">
+                                    <div class="report-stat">
+                                        <span class="stat-label">Target Demo</span>
+                                        <span class="stat-value">85%</span>
+                                    </div>
+                                    <div class="report-stat">
+                                        <span class="stat-label">Active Users</span>
+                                        <span class="stat-value">25K</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="report-actions">
+                                <button class="btn-download">
+                                    <i class="fas fa-download"></i>
+                                    Download Report
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="report-card">
+                            <div class="report-header">
+                                <i class="fas fa-trophy"></i>
+                                <h4>Campaign Impact Report</h4>
+                            </div>
+                            <div class="report-preview">
+                                <p>Analysis of our major campaigns including reach, engagement, and conversion metrics.
+                                </p>
+                                <div class="report-stats">
+                                    <div class="report-stat">
+                                        <span class="stat-label">Campaign ROI</span>
+                                        <span class="stat-value">340%</span>
+                                    </div>
+                                    <div class="report-stat">
+                                        <span class="stat-label">Conversions</span>
+                                        <span class="stat-value">2.3K</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="report-actions">
+                                <button class="btn-download">
+                                    <i class="fas fa-download"></i>
+                                    Download Report
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reports-cta">
+                        <div class="cta-content">
+                            <h4>Subscribe to Our Reports</h4>
+                            <p>Get monthly insights and analytics delivered to your inbox</p>
+                            <div class="cta-form">
+                                <input type="email" placeholder="Enter your email">
+                                <button class="btn btn-primary">Subscribe</button>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
     <!-- Footer -->
     <footer class="footer">
+        <div class="footer-background">
+            <div class="footer-shapes">
+                <div class="footer-shape shape-1"></div>
+                <div class="footer-shape shape-2"></div>
+                <div class="footer-shape shape-3"></div>
+            </div>
+        </div>
+
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <div class="footer-logo">
-                        <i class="fas fa-graduation-cap"></i>
-                        <span>SRCC</span>
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <div class="logo-globe">
+                                <i class="fas fa-globe-americas"></i>
+                            </div>
+                            <div class="logo-text">
+                                <h3>FMA SRCC</h3>
+                                <p>Financial Management Association</p>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Driving Insight, Fueling Change - Empowering the next generation of finance leaders through
+                            innovation, research, and global networking.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fas fa-podcast"></i>
+                            </a>
+                        </div>
                     </div>
-                    <p>Excellence in Commerce Education Since 1926</p>
-                    <div class="social-links">
-                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h4>About FMA</h4>
+                            <ul>
+                                <li><a href="#what-is-fma">What is FMA</a></li>
+                                <li><a href="#initiatives">Live Projects</a></li>
+                                <li><a href="#casebook">Casebook</a></li>
+                                <li><a href="#case-competition">Case Competition</a></li>
+                                <li><a href="#alumni">Notable Alumni</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column">
+                            <h4>Departments</h4>
+                            <ul>
+                                <li><a href="#research">Research & Publications</a></li>
+                                <li><a href="#finance">Finance Initiatives</a></li>
+                                <li><a href="#consulting">Consulting & Strategy</a></li>
+                                <li><a href="#marketing">Marketing & Outreach</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column">
+                            <h4>Resources</h4>
+                            <ul>
+                                <li><a href="#">FINSPIRE Journal</a></li>
+                                <li><a href="#">Research Papers</a></li>
+                                <li><a href="#">Market Reports</a></li>
+                                <li><a href="#">Podcast Series</a></li>
+                                <li><a href="#">Case Studies</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-column">
+                            <h4>Connect</h4>
+                            <ul>
+                                <li><a href="#">Join FMA</a></li>
+                                <li><a href="#">Contact Us</a></li>
+                                <li><a href="#">Partnerships</a></li>
+                                <li><a href="#">Alumni Network</a></li>
+                                <li><a href="#">Events</a></li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
-                
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul class="footer-links">
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#courses">Courses</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
+
+                <div class="footer-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">3000+</span>
+                        <span class="stat-label">Global Members</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">175+</span>
+                        <span class="stat-label">Active Chapters</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">160+</span>
+                        <span class="stat-label">SRCC Members</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">6+</span>
+                        <span class="stat-label">Countries</span>
+                    </div>
                 </div>
-                
-                <div class="footer-section">
-                    <h4>Academic</h4>
-                    <ul class="footer-links">
-                        <li><a href="#faculty">Faculty</a></li>
-                        <li><a href="#alumni">Alumni</a></li>
-                        <li><a href="#student-life">Student Life</a></li>
-                        <li><a href="#">Admissions</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-section">
-                    <h4>Contact Info</h4>
-                    <div class="contact-info">
-                        <p><i class="fas fa-map-marker-alt"></i> Maurice Nagar, Delhi-110007</p>
-                        <p><i class="fas fa-phone"></i> 011-27667905</p>
-                        <p><i class="fas fa-envelope"></i> principaloffice@srcc.du.ac.in</p>
+
+                <div class="footer-newsletter">
+                    <div class="newsletter-content">
+                        <h4>Stay Updated</h4>
+                        <p>Subscribe to our newsletter for the latest insights in finance and economics</p>
+                        <div class="newsletter-form">
+                            <input type="email" placeholder="Enter your email address">
+                            <button class="btn btn-primary">
+                                <span>Subscribe</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
-                <p>&copy; 2025 DREADX DEVS. All rights reserved.</p>
+                <div class="footer-bottom-content">
+                    <div class="footer-copyright">
+                        <p>&copy; 2024 Financial Management Association, SRCC Chapter. All rights reserved.</p>
+                    </div>
+                    <div class="footer-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Shri Ram College of Commerce, University of Delhi, Delhi, India</span>
+                    </div>
+                </div>
             </div>
         </div>
     </footer>
 
-    <!-- Floating Action Button -->
-    <div class="floating-btn" id="floating-btn">
-        <i class="fas fa-question-circle"></i>
-        <span class="floating-tooltip">Need Help?</span>
-    </div>
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
 
+    <!-- Scripts -->
     <script src="app.js"></script>
 </body>
+
 </html>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Know More</span>
+            <h2 class="section-title">About FMA SRCC</h2>
+        </div>
+
+        <div class="about-tabs">
+            <div class="tab-navigation">
+                <button class="tab-btn active" data-tab="what-is-fma">What is FMA</button>
+                <button class="tab-btn" data-tab="initiatives">Live Projects</button>
+                <button class="tab-btn" data-tab="casebook">Casebook</button>
+                <button class="tab-btn" data-tab="case-competition">Case Competition</button>
+                <button class="tab-btn" data-tab="alumni">Notable Alumni</button>
+            </div>
+
+            <div class="tab-content">
+                <!-- What is FMA Tab -->
+                <div class="tab-panel active" id="what-is-fma">
+                    <div class="tab-grid">
+                        <div class="tab-text">
+                            <h3>Financial Management Association</h3>
+                            <p>Established in 1970, the Financial Management Association International (FMA) is a global
+                                leader in developing and disseminating knowledge about financial decision making. FMA's
+                                mission is to broaden the common interests between academicians and practitioners,
+                                provide opportunities for professional interaction between and among academicians,
+                                practitioners and students.</p>
+
+                            <div class="mission-points">
+                                <div class="mission-point">
+                                    <i class="fas fa-target"></i>
+                                    <div>
+                                        <h4>Mission</h4>
+                                        <p>Bridging the gap between financial theory and practical application through
+                                            innovative research and education.</p>
+                                    </div>
+                                </div>
+
+                                <div class="mission-point">
+                                    <i class="fas fa-eye"></i>
+                                    <div>
+                                        <h4>Vision</h4>
+                                        <p>To be the premier global organization for advancing financial knowledge and
+                                            developing future leaders.</p>
+                                    </div>
+                                </div>
+
+                                <div class="mission-point">
+                                    <i class="fas fa-heart"></i>
+                                    <div>
+                                        <h4>Values</h4>
+                                        <p>Excellence, Integrity, Innovation, and Collaboration in all our endeavors.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-visual">
+                            <div class="fma-timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-year">1970</div>
+                                    <div class="timeline-content">
+                                        <h4>Foundation</h4>
+                                        <p>FMA International established</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-year">2020</div>
+                                    <div class="timeline-content">
+                                        <h4>FMA SRCC</h4>
+                                        <p>SRCC Chapter launched</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-year">2024</div>
+                                    <div class="timeline-content">
+                                        <h4>Growth</h4>
+                                        <p>160+ active members</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Projects Tab -->
+                <div class="tab-panel" id="initiatives">
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>Market Analysis</h4>
+                            <p>Comprehensive market research and analysis projects for real companies</p>
+                            <div class="project-stats">
+                                <span>8 Active Projects</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h4>M&A Advisory</h4>
+                            <p>Merger and acquisition consulting for startups and SMEs</p>
+                            <div class="project-stats">
+                                <span>5 Active Projects</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <h4>Valuation Services</h4>
+                            <p>Company valuation and financial modeling projects</p>
+                            <div class="project-stats">
+                                <span>6 Active Projects</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4>Risk Assessment</h4>
+                            <p>Financial risk analysis and management consulting</p>
+                            <div class="project-stats">
+                                <span>5 Active Projects</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-highlights">
+                        <h3>Recent Project Highlights</h3>
+                        <div class="highlight-list">
+                            <div class="highlight-item">
+                                <i class="fas fa-star"></i>
+                                <span>SBI Mutual Fund Analysis Report - Comprehensive market analysis</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-star"></i>
+                                <span>Fintech Startup Valuation - Series A funding advisory</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-star"></i>
+                                <span>ESG Investment Research - Sustainable finance analysis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Casebook Tab -->
+                <div class="tab-panel" id="casebook">
+                    <div class="casebook-content">
+                        <div class="casebook-intro">
+                            <h3>FMA SRCC Casebook</h3>
+                            <p>Our comprehensive collection of real-world case studies and business scenarios designed
+                                to enhance analytical thinking and problem-solving skills.</p>
+                        </div>
+
+                        <div class="casebook-categories">
+                            <div class="category-card">
+                                <div class="category-header">
+                                    <i class="fas fa-building"></i>
+                                    <h4>Corporate Finance</h4>
+                                </div>
+                                <ul>
+                                    <li>Capital Structure Optimization</li>
+                                    <li>Dividend Policy Analysis</li>
+                                    <li>Working Capital Management</li>
+                                    <li>Financial Restructuring</li>
+                                </ul>
+                            </div>
+
+                            <div class="category-card">
+                                <div class="category-header">
+                                    <i class="fas fa-chart-pie"></i>
+                                    <h4>Investment Management</h4>
+                                </div>
+                                <ul>
+                                    <li>Portfolio Optimization</li>
+                                    <li>Asset Allocation Strategies</li>
+                                    <li>Risk Management</li>
+                                    <li>Alternative Investments</li>
+                                </ul>
+                            </div>
+
+                            <div class="category-card">
+                                <div class="category-header">
+                                    <i class="fas fa-university"></i>
+                                    <h4>Banking & Financial Services</h4>
+                                </div>
+                                <ul>
+                                    <li>Credit Risk Assessment</li>
+                                    <li>Digital Banking Innovation</li>
+                                    <li>Regulatory Compliance</li>
+                                    <li>Fintech Integration</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Competition Tab -->
+                <div class="tab-panel" id="case-competition">
+                    <div class="competition-content">
+                        <div class="competition-hero">
+                            <h3>SHRI RAM CASEPRESSO</h3>
+                            <p>Annual flagship case competition attracting top talent from across the globe</p>
+                            <div class="competition-stats">
+                                <div class="comp-stat">
+                                    <span class="stat-num">100,000+</span>
+                                    <span class="stat-label">Registrations</span>
+                                </div>
+                                <div class="comp-stat">
+                                    <span class="stat-num">500+</span>
+                                    <span class="stat-label">Universities</span>
+                                </div>
+                                <div class="comp-stat">
+                                    <span class="stat-num">50+</span>
+                                    <span class="stat-label">Countries</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competition-rounds">
+                            <div class="round-card">
+                                <div class="round-number">01</div>
+                                <h4>Preliminary Round</h4>
+                                <p>Online case study submission and analysis</p>
+                            </div>
+                            <div class="round-card">
+                                <div class="round-number">02</div>
+                                <h4>Semi-Finals</h4>
+                                <p>Virtual presentation and Q&A session</p>
+                            </div>
+                            <div class="round-card">
+                                <div class="round-number">03</div>
+                                <h4>Grand Finale</h4>
+                                <p>Live presentation at SRCC campus</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notable Alumni Tab -->
+                <div class="tab-panel" id="alumni">
+                    <div class="alumni-content">
+                        <div class="alumni-intro">
+                            <h3>Our Notable Alumni</h3>
+                            <p>FMA SRCC alumni have gone on to make significant contributions in the world of finance,
+                                consulting, and business leadership.</p>
+                        </div>
+
+                        <div class="alumni-grid">
+                            <div class="alumni-card">
+                                <div class="alumni-photo">
+                                    <i class="fas fa-user-tie"></i>
+                                </div>
+                                <div class="alumni-info">
+                                    <h4>Investment Banking</h4>
+                                    <p>Goldman Sachs, JPMorgan Chase, Morgan Stanley</p>
+                                    <span>15+ Alumni</span>
+                                </div>
+                            </div>
+
+                            <div class="alumni-card">
+                                <div class="alumni-photo">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <div class="alumni-info">
+                                    <h4>Management Consulting</h4>
+                                    <p>McKinsey, BCG, Bain & Company</p>
+                                    <span>12+ Alumni</span>
+                                </div>
+                            </div>
+
+                            <div class="alumni-card">
+                                <div class="alumni-photo">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <div class="alumni-info">
+                                    <h4>Entrepreneurship</h4>
+                                    <p>Founded successful startups and ventures</p>
+                                    <span>8+ Alumni</span>
+                                </div>
+                            </div>
+
+                            <div class="alumni-card">
+                                <div class="alumni-photo">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="alumni-info">
+                                    <h4>Academia</h4>
+                                    <p>PhD programs at top global universities</p>
+                                    <span>10+ Alumni</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Research Section -->
+<section id="research" class="research">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-badge">Knowledge Hub</span>
+            <h2 class="section-title">Research & Publications</h2>
+            <p class="section-subtitle">Advancing financial knowledge through rigorous research and analysis</p>
+        </div>
+
+        <div class="research-content">
+            <div class="research-intro">
+                <h3>Driving Financial Knowledge</h3>
+                <p>Our Research & Analysis department drives the advancement of financial knowledge by fostering
+                    rigorous academic inquiry and original research among students. Through curated journal
+                    publications, research paper presentations, and collaboration with faculty mentors, we empower
+                    members to contribute insightful, analytically robust work that influences finance scholarship and
+                    practice.</p>
+            </div>
+
+            <div class="research-areas">
+                <div class="area-card">
+                    <div class="area-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h4>FINSPIRE Journal</h4>
+                    <p>Our flagship publication featuring cutting-edge research in finance, economics, and business
+                        strategy.</p>
+                    <div class="area-stats">
+                        <span>Quarterly Publication</span>
+                        <span>50+ Papers Published</span>
+                    </div>
+                </div>
+
+                <div class="area-card">
+                    <div class="area-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h4>Market Research</h4>
+                    <p>Comprehensive analysis of financial markets, trends, and emerging opportunities.</p>
+                    <div class="area-stats">
+                        <span>Monthly Reports</span>
+                        <span>20+ Market Studies</span>
+                    </div>
+                </div>
+
+                <div class="area-card">
+                    <div class="area-icon">
+                        <i class="fas fa-chart-area"></i>
+                    </div>
+                    <h4>Policy Analysis</h4>
+                    <p>In-depth examination of financial policies and their economic implications.</p>
+                    <div class="area-stats">
+                        <span>Policy Briefs</span>
+                        <span>15+ Analysis Papers</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="publications-showcase">
+                <h3>Recent Publications</h3>
+                <div class="publications-grid">
+                    <div class="publication-card">
+                        <div class="publication-meta">
+                            <span class="pub-type">Research Paper</span>
+                            <span class="pub-date">Nov 2024</span>
+                        </div>
+                        <h4>Digital Banking Revolution in India</h4>
+                        <p>Analysis of fintech adoption and its impact on traditional banking</p>
+                        <div class="publication-authors">
+                            <i class="fas fa-users"></i>
+                            <span>By FMA Research Team</span>
+                        </div>
+                    </div>
+
+                    <div class="publication-card">
+                        <div class="publication-meta">
+                            <span class="pub-type">Market Report</span>
+                            <span class="pub-date">Oct 2024</span>
+                        </div>
+                        <h4>ESG Investment Trends</h4>
+                        <p>Comprehensive study of sustainable investment practices</p>
+                        <div class="publication-authors">
+                            <i class="fas fa-users"></i>
+                            <span>By Sustainability Team</span>
+                        </div>
+                    </div>
+
+                    <div class="publication-card">
+                        <div class="publication-meta">
+                            <span class="pub-type">Policy Brief</span>
+                            <span class="pub-date">Sep 2024</span>
+                        </div>
+                        <h4>Cryptocurrency Regulation</h4>
+                        <p>Policy recommendations for digital asset governance</p>
+                        <div class="publication-authors">
+                            <i class="fas fa-users"></i>
+                            <span>By Policy Research Team</span>
+                        </div>
+                    </div>
+                </div>
