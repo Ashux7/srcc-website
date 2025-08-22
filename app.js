@@ -182,14 +182,14 @@ document.addEventListener('DOMContentLoaded', function () {
         }, 500 + i * 320);
     });
 
-    // Section header floating badge
-    document.querySelectorAll('.section-badge').forEach(badge => {
-        let degree = 0;
-        setInterval(() => {
-            degree = (degree + 5) % 360;
-            badge.style.transform = `rotate(${degree}deg) scale(1.06)`;
-        }, 240);
-    });
+    // // Section header floating badge
+    // document.querySelectorAll('.section-badge').forEach(badge => {
+    //     let degree = 0;
+    //     setInterval(() => {
+    //         degree = (degree + 5) % 360;
+    //         badge.style.transform = `rotate(${degree}deg) scale(1.06)`;
+    //     }, 240);
+    // });
 
     // Add scroll indicator bounce effect (if present)
     const scrollIndicator = document.querySelector('.scroll-indicator');

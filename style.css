@@ -689,7 +689,7 @@ p {
 }
 
 .main-card {
-  z-index: 3;
+  z-index: 0;
 }
 
 .card-header {
@@ -748,11 +748,11 @@ p {
 }
 
 .floating-card {
-  position: absolute;
+  position: relative;
   width: 200px;
   padding: 1.5rem;
   text-align: center;
-  background: white;
+  background: pink;
   border-radius: var(--border-radius-md);
   box-shadow: var(--shadow-medium);
   animation: cardFloat 3s ease-in-out infinite;
@@ -775,21 +775,26 @@ p {
 }
 
 .card-1 {
-  top: -20px;
-  right: -100px;
+  top: 20px;
+  left: 10%;
   animation-delay: 0.5s;
+  z-index: 1;
+  position: relative;
 }
 
 .card-2 {
-  bottom: 50px;
-  left: -120px;
+  top: 10px;
+  left: 50%;
   animation-delay: 1s;
+  z-index: 2;
+  position:relative;
 }
 
 .card-3 {
-  top: 100px;
-  right: -80px;
+  left: 10%;
   animation-delay: 1.5s;
+  z-index: 3;
+  position: relative;
 }
 
 @keyframes cardFloat {
